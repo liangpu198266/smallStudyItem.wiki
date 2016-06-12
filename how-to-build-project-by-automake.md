@@ -29,8 +29,7 @@ For Example:
 
 `AC_OUTPUT`
 
-4 执行以下两个命令，分别生成aclocal.m4和configure文件 生成：aclocal autoconf
-然后在src下创建Makefile.am
+* 4 执行以下两个命令，分别生成aclocal.m4和configure文件 生成：aclocal autoconf然后在src下创建Makefile.am
 
 For example:
 `#applications and libraries`
@@ -40,8 +39,8 @@ For example:
 `netcmd_SOURCES          = netcmd.c fileUtils.c`
 `netcmd_CFLAGS           =-DDEBUG_MODE -g`
 
-5 automake --add-missing
-6 ./configure  && make
+* 5 automake --add-missing
+* 6 ./configure  && make
 
 注意：如果有libtools错误
 [1]libtoolize --version
