@@ -1,5 +1,3 @@
-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-Part 1 how to build project by automake
 1 autoscan命令生成一个名为configure.scan文件
 2 将configure.scan改名为configure.in
 3 修改configure.in
