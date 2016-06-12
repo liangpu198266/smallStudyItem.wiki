@@ -1,6 +1,6 @@
-1 autoscan命令生成一个名为configure.scan文件
-2 将configure.scan改名为configure.in
-3 修改configure.in
+* 1 autoscan命令生成一个名为configure.scan文件
+* 2 将configure.scan改名为configure.in
+* 3 修改configure.in
 
 For Example:
 `# Process this file with autoconf to produce a configure script.`
