@@ -5,8 +5,6 @@ Part 1 how to build project by automake
 3 修改configure.in
 
 For Example:
-===============================================================
-
 `# Process this file with autoconf to produce a configure script.`
 
 `AC_PREREQ([2.65])`
@@ -33,20 +31,17 @@ For Example:
 
 `AC_OUTPUT`
 
-==================================================================
-
 4 执行以下两个命令，分别生成aclocal.m4和configure文件 生成：aclocal autoconf
 然后在src下创建Makefile.am
 
 For example:
-===================================================================
 `#applications and libraries`
 `bin_PROGRAMS            = netcmd`
 
 `#sub source code`
 `netcmd_SOURCES          = netcmd.c fileUtils.c`
 `netcmd_CFLAGS           =-DDEBUG_MODE -g`
-===================================================================
+
 5 automake --add-missing
 6 ./configure  && make
 
